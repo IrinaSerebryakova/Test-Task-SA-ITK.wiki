@@ -1,6 +1,4 @@
-
-<img width="884" height="744" alt="image" src="https://github.com/user-attachments/assets/cd626595-eaab-4bba-9ee0-e94c6da5694d" />
-
+<img width="884" height="744" alt="image" src="https://github.com/user-attachments/assets/4cc8d0a6-0dbe-4d90-aaee-477673690c3f" />
 
 @startuml
 autonumber
