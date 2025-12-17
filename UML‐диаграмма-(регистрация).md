@@ -1,5 +1,4 @@
-
-<img width="996" height="1001" alt="image" src="https://github.com/user-attachments/assets/ae9eba0d-ce62-4d78-a6a3-b6a9d852de3c" />
+<img width="963" height="884" alt="image" src="https://github.com/user-attachments/assets/c8790e32-cc67-4a6c-825d-95a0fe263a7b" />
 
 @startuml
 autonumber
@@ -8,15 +7,16 @@ skinparam ParticipantPadding 40
 
 title Регистрация пользователя
 
-actor "Пользователь" as User
+actor "Пользователь" as u
 participant Frontend as f
 participant Backend as b
 control Keycloak as k
 database DB as d
 
-User -> f: нажимает на кнопку "Зарегистрироваться"
-f --> User: отображение страницы регистрации
-User -> f: вводит имя, фамилию, email, пароль, отмечает чекбокс согласия, \nкликает "Продолжить"
+' === РЕГИСТРАЦИЯ ===
+u -> f: нажимает на кнопку "Зарегистрироваться"
+f --> u: отображение страницы регистрации
+u -> f: вводит имя, фамилию, email, пароль, отмечает чекбокс согласия, \nкликает "Продолжить"
 f --> f : валидация на фронте
 note right of f
   - поля не пустые
@@ -36,13 +36,9 @@ k --> b : передача access_token, refresh_token
 note left: время жизни\n access_token - 5 часов
 note right: время жизни\n refresh_token -7 дней
 b -> d: создаётся запись в таблице\n users
-b --> f : передача access_token, refresh_token
-f --> User: отображение сайта
-note left of f: пользователь теперь\n зарегистрирован
+b --> f : передача access_token, refresh_token 200 ОК
+note right of f: пользователь теперь\n зарегистрирован
+f --> u: отображение сайта
 
-else #LavenderBlush Есть ошибки
-  k --> b: список ошибок
-  b --> f: список ошибок
-  f --> User: подсвечивает поля, показывает тексты ошибок
 end
 @enduml
