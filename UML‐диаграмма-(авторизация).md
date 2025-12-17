@@ -23,7 +23,7 @@ alt #MintCream Валидация успешна
 k --> b : передача access_token, refresh_token
 note left: время жизни\n access_token - 5 часов
 note right: время жизни\n refresh_token -7 дней
-b --> f : передача access_token, refresh_token
+b --> f : передача access_token, refresh_token 200 ОК
 f --> u: отображение сайта
 note left of f: пользователь теперь\n авторизован
 
