@@ -18,8 +18,7 @@
 | **End Points** | `[TBD]` |
 | **Ссылка Figma** | [Страница авторизации](https://www.figma.com/proto/xPEQociCMEvRjK4UbyGgHJ/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F?node-id=0-1&t=ur2mVp3VpvvXygmw-1) |
 | **Требование к UI/UX** | 1. Логотип системы он-лайн обучения.<br><br>2. Окно авторизации в системе:<br>* Поле ввода электронной почты;<br>* Поле ввода пароля;<br>* Кнопка "Запомнить меня";<br>* Кнопка входа в систему (отправки данных формы);<br>* Кнопка "Забыли пароль?";<br>* Кнопка "Зарегистрироваться"|
-| **UI** | **Обычное состояние:**
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/6b394d8a-8215-426b-974c-0977fbda9b2d" />
+| **UI** | **Обычное состояние:**<br><img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/6b394d8a-8215-426b-974c-0977fbda9b2d" /><br>**Состояние при активации поля "Электронная почта" и кнопки "Войти":**<br><img width="700" height="297" alt="image" src="https://github.com/user-attachments/assets/37739f3f-7b01-4aa2-8b5a-a90e441ddb02" /><br>**Состояние при наведение на поле "Забыли пароль?" и проставленной галочки в чек-боксе "Запомнить меня":**<br><img width="700" height="294" alt="image" src="https://github.com/user-attachments/assets/f1d5a72a-a7b9-4a4a-b139-00a535ddc3cd" /><br>
 
 
 <br>`[Состояние с ошибкой при вводе неверного пароля:]`<br>`[Состояние с ошибкой "Пользователь не найден":]`Здесь должны располагаться UI макеты ЭКРАНОВ, строго по порядку пути пользователя. Выгружаются файлы, PNG, JPEG  устанавливается одинаковый размер (700) |
