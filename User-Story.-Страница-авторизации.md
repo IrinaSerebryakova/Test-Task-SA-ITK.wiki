@@ -26,13 +26,7 @@
 | Логотип системы<br><img width="200" height="61" alt="image" src="https://github.com/user-attachments/assets/fd049b28-cb2b-4d15-830b-326074586267" />| Изображение | Неактивный | Декоративный элемент|
 | Поле ввода электронной почты<br><img width="200" height="77" alt="image" src="https://github.com/user-attachments/assets/c1f65a33-8dba-4b38-9a6a-43b74bea675e" />| Поле ввода | Активный | Позволяет ввести электронную почту для дальнейшей идентификации пользователя в системе|
 | Поле ввода пароля<br><img width="200" height="71" alt="image" src="https://github.com/user-attachments/assets/93f2732f-8250-4870-9b6f-1be57a759ce8" />| Поле ввода | Активный | Позволяет ввести пароль для дальнейшей аутентификации пользователя в системе |
-| Кнопка "Запомнить меня"<br>
-<img width="200" height="67" alt="image" src="https://github.com/user-attachments/assets/4cb13a9a-b1e3-4927-8fb1-40bc404ab538" />
-| Кнопка | Активный | Позволяет пользователю оставаться авторизованным в системе |
-| Кнопка входа в систему (отправки данных формы)<br>
-<img width="200" height="71" alt="image" src="https://github.com/user-attachments/assets/a14649d5-330a-4ba8-a013-65a1774cf18b" />
-| Кнопка | Активный | Отправляет данные формы для проверки возможности предоставления доступа к системе |
+| Кнопка "Запомнить меня"<br><img width="200" height="67" alt="image" src="https://github.com/user-attachments/assets/4cb13a9a-b1e3-4927-8fb1-40bc404ab538" />| Кнопка | Активный | Позволяет пользователю оставаться авторизованным в системе |
+| Кнопка входа в систему (отправки данных формы)<br><img width="200" height="71" alt="image" src="https://github.com/user-attachments/assets/a14649d5-330a-4ba8-a013-65a1774cf18b" />| Кнопка | Активный | Отправляет данные формы для проверки возможности предоставления доступа к системе |
 | Кнопка "Забыли пароль?"<br><img width="194" height="69" alt="image" src="https://github.com/user-attachments/assets/b5ae127f-29ed-42f5-8d72-b3dbd0c33bd0" />| Кнопка | Активный | Позволяет перейти на страницу ввода электронной почты для отправки ссылки для сброса пароля|
-| Кнопка "Зарегистрироваться"<br>
-<img width="200" height="91" alt="image" src="https://github.com/user-attachments/assets/562196fa-01c6-49df-abf0-e41ad4d1fba5" />
-| Кнопка | Активный |Позволяет перейти на страницу ввода информации о пользователе для регистрации в системе|
+| Кнопка "Зарегистрироваться"<br><img width="200" height="91" alt="image" src="https://github.com/user-attachments/assets/562196fa-01c6-49df-abf0-e41ad4d1fba5" />| Кнопка | Активный |Позволяет перейти на страницу ввода информации о пользователе для регистрации в системе|
