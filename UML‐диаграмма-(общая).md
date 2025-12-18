@@ -1,10 +1,13 @@
+<img width="1293" height="2440" alt="image" src="https://github.com/user-attachments/assets/10aa3e3c-e16d-4341-80a6-4ba548dd314c" />
+
+
 @startuml
 
 autonumber
 skinparam maxMessageSize 200
 skinparam ParticipantPadding 50
 
-title Регистрация, аутентификация и авторизация пользователя
+title Регистрация с подтверждением email и последующий вход
 
 actor "Пользователь" as u
 participant Frontend as f
@@ -59,31 +62,28 @@ activate f
 f -> b : GET /verify?token=abc123
 activate b
 
-b -> d : проверить наличие пользователя в БД
+b -> d : найти запись по token
 activate d
-d --> b : пользователь (или null)
+d --> b : пользователь {email, hashedPassword, status, token, createdAt} (или null)
 deactivate d
 
-b -> k : создать пользователя
-activate k
-k --> k : полная валидация email и пароля
-k --> b: токены пользователя
-deactivate k
-
 alt #MintCream Токен найден\nи не истёк (TTL ≤ 24h)
-  b -> d : обновить статус → "подтверждён"\nудалить/invalidate токен
+  
+b -> k : создать пользователя в Keycloak\n(email, пароль из БД)
+ activate k
+  k --> b : OK (пользователь создан, emailVerified=true)
+  deactivate k
+
+b -> d : обновить статус → "подтверждён"\nудалить/invalidate токен
   activate d
   d --> b : OK
   deactivate d
   b --> f : 302 Redirect → /welcome
   f --> u : отображение страницы\n"Аккаунт подтверждён!"
-else #LavenderBlush Токен отсутствует,\nнедействителен или истёк
-  b --> f : 400 Bad Request\n"Ссылка недействительна"
-  f --> u : страница ошибки:\n"Срок действия ссылки истёк"
-else #LavenderBlush Пользователь не найден / не подтверждён
- b --> f : 403 Forbidden\n"Аккаунт не подтверждён"
+else #LavenderBlush Токен отсутствует,\nнедействителен или истёк. Пользователь не найден / не подтверждён
+  b --> f : 400, 401, 403
   deactivate b
-f --> u : страница ошибки:\n"Аккаунт не подтверждён"
+f --> u : страница ошибки с текстом ошибки
 deactivate f
 end
 
@@ -111,8 +111,10 @@ f -> b : POST / email и пароль
 activate b
 b --> b : валидация входных параметров (формат email, сложность пароля и т.д.)
 
+alt #MintCream Валидация успешна,\n пользователь сохранён в БД
 b -> k : запрос на проверку прав доступа
 activate k
+
 k --> k : полная валидация email и пароля
 k --> b: выдача токена
 deactivate k
@@ -123,6 +125,13 @@ d --> b : OK
 deactivate d
 b --> f : 200 OK
 f --> u : отображение главной страницы
+
+else #LavenderBlush Пользователь не найден / БД недоступна
+ b --> f : 400 или 500
+  deactivate b
+f --> u : страница ошибки с текстом ошибки
+deactivate f
+end
 
 @enduml
 
