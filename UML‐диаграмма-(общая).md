@@ -1,3 +1,5 @@
+Нажмите правой кнопкой мыши и выберите "Открыть в новой вкладке"
+
 <img width="1293" height="2440" alt="image" src="https://github.com/user-attachments/assets/10aa3e3c-e16d-4341-80a6-4ba548dd314c" />
 
 
