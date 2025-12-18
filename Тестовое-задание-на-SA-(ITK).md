@@ -1,6 +1,6 @@
 [Тестовое задание](https://github.com/IrinaSerebryakova/Test-Task-SA-ITK/wiki/Test-Task-(description))
 
-[User-story. Страница регистрации](https://github.com/IrinaSerebryakova/Test-Task-SA-ITK/wiki/User-Stroy.-%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
+[User-story. Страница регистрации](https://github.com/IrinaSerebryakova/Test-Task-SA-ITK/wiki/User-Story.-%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0-%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
 
 [UML‐диаграмма (регистрация)](https://github.com/IrinaSerebryakova/Test-Task-SA-ITK/wiki/UML%E2%80%90%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-(%D1%80%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F))
 
