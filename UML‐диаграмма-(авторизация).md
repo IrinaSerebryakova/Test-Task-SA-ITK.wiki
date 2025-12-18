@@ -12,9 +12,9 @@ participant Frontend as f
 participant Backend as b
 control Keycloak as k
 
-u -> f : нажимает на кнопку "Войти"
+u -> f : заходит на главную страницу сайта
 f --> u : отображение страницы авторизации
-u -> f : вводит email и пароль
+u -> f : вводит email и пароль, нажимает на кнопку "Войти"
 f -> b : email и пароль
 b -> k : запрос на получение токенов
 k --> k : валидация email и пароля
